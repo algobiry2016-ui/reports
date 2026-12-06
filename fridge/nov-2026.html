@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقرير الثلاجة نوفمبر 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#F1F4EE; --surface:#FFFFFF; --surface-2:#E7EDE3; --line:#DCE2D7;
+  --ink:#1E3326; --ink-2:#2A332C; --muted:#69736A;
+  --brand:#2F5A3F; --brand-2:#5E8A6C; --brand-soft:#DDE8DC; --track:#E9EEE5;
+  --gold:#B97E1E; --gold-soft:#F5EBD6;
+  --ok:#2F5A3F; --ok-soft:#DDE8DC;
+  --warn:#A6383C; --warn-soft:#F4E0DF;
+  --rose:#B8436B;
+  --s1:#2F5A3F; --s2:#B97E1E; --s3:#B8436B; --s4:#B7C1B3;
+  --shadow:0 1px 2px rgba(30,26,23,.04),0 6px 24px rgba(30,26,23,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#111813; --surface:#19231C; --surface-2:#213028; --line:#2C3A30;
+    --ink:#E4EDE4; --ink-2:#D3DCD3; --muted:#9AA79C;
+    --brand:#7DB592; --brand-2:#5E9473; --brand-soft:#243A2C; --track:#24302A;
+    --gold:#E0AE55; --gold-soft:#33291A;
+    --ok:#7DB592; --ok-soft:#243A2C;
+    --warn:#E57B7E; --warn-soft:#3A2224;
+    --rose:#E487A8;
+    --s1:#7DB592; --s2:#E0AE55; --s3:#E487A8; --s4:#5B6A5F;
+    --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+    --bg:#111813; --surface:#19231C; --surface-2:#213028; --line:#2C3A30;
+    --ink:#E4EDE4; --ink-2:#D3DCD3; --muted:#9AA79C;
+    --brand:#7DB592; --brand-2:#5E9473; --brand-soft:#243A2C; --track:#24302A;
+    --gold:#E0AE55; --gold-soft:#33291A;
+    --ok:#7DB592; --ok-soft:#243A2C;
+    --warn:#E57B7E; --warn-soft:#3A2224;
+    --rose:#E487A8;
+    --s1:#7DB592; --s2:#E0AE55; --s3:#E487A8; --s4:#5B6A5F;
+    --shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:16.5px;line-height:1.9;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* hero */
+header.hero{background:var(--bg);color:var(--ink);padding:44px 0 34px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .eyebrow{font-size:15px;color:var(--brand);font-weight:600}
+.hero h1{font-family:"Almarai","IBM Plex Sans Arabic",sans-serif;font-size:clamp(28px,4.6vw,44px);line-height:1.4;margin:8px 0 6px;font-weight:800;max-width:860px;color:var(--ink)}
+.hero .sub{color:var(--muted);font-size:15px}
+.hero .scope{margin-top:20px;background:var(--surface);border:1px solid var(--line);border-inline-start:5px solid var(--brand);border-radius:14px;padding:14px 18px;font-size:15px;max-width:860px;color:var(--ink-2)}
+.hero svg.petals{position:absolute;inset-inline-start:-80px;top:-60px;width:340px;opacity:.07;animation:spin 60s linear infinite}
+.hero svg.petals g{fill:var(--brand)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.theme-btn{position:absolute;top:16px;inset-inline-start:16px;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+
+/* toc */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:13px;color:var(--ink-2);text-decoration:none;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);white-space:nowrap}
+nav.toc a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* sections */
+section{padding:44px 0 8px}
+h2{font-family:"Almarai","IBM Plex Sans Arabic",sans-serif;font-weight:800;font-size:clamp(22px,3vw,28px);margin:0 0 18px;line-height:1.4;display:flex;align-items:center;gap:12px}
+h2 .no{font-size:13px;font-weight:600;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:3px 12px;flex:none}
+.sub4{font-family:"Almarai","IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:17px;margin:22px 0 6px;color:var(--brand)}
+h3{font-family:"Almarai","IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:19px;margin:28px 0 8px;color:var(--ink)}
+p{margin:0 0 14px;color:var(--ink-2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin:18px 0}
+.card h4{margin:0 0 4px;font-size:16px}
+.card .cap{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.callout{border-inline-start:4px solid var(--brand);background:var(--surface);border-radius:12px;padding:16px 18px;margin:18px 0;color:var(--ink)}
+.callout b{color:var(--brand)}
+.note{background:var(--surface-2);border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15px;color:var(--ink-2)}
+ul.bul{list-style:none;padding:0;margin:10px 0}
+ul.bul li{position:relative;padding-inline-start:24px;margin:8px 0;color:var(--ink-2)}
+ul.bul li::before{content:"";position:absolute;inset-inline-start:4px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--brand-2)}
+
+/* additions */
+.add{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:16px;padding:18px 20px;margin:20px 0}
+.add p,.add li{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--gold);margin-bottom:6px}
+.tag::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gold)}
+.upd{background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);border-radius:16px;padding:16px 20px;margin:18px 0;color:var(--ink)}
+.upd .tag{color:var(--ok)} .upd .tag::before{background:var(--ok)}
+.legend-add{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:16px}
+.legend-add span{display:inline-flex;align-items:center;gap:6px}
+.legend-add i{width:12px;height:12px;border-radius:3px;display:inline-block}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.kpi .l{font-size:13.5px;color:var(--muted)}
+.kpi .v{font-size:28px;font-weight:700;line-height:1.3;margin-top:4px;color:var(--ink)}
+.kpi .v small{font-size:14px;font-weight:500;color:var(--ink-2);margin-inline-start:4px}
+.kpi.hl{background:var(--brand);border-color:var(--brand)}
+.kpi.hl .l,.kpi.hl .v,.kpi.hl .v small{color:#fff}
+.kpi.gold{background:var(--gold-soft);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface-2);font-weight:600;color:var(--ink);font-size:14px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.n,th.n{text-align:left;font-variant-numeric:tabular-nums;direction:ltr}
+tr.total td{font-weight:700;background:var(--surface-2)}
+.pill{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:999px;font-weight:600}
+.pill.hi{background:var(--warn-soft);color:var(--warn)}
+.pill.md{background:var(--gold-soft);color:var(--gold)}
+
+/* hbar */
+.hbars{display:flex;flex-direction:column;gap:10px}
+.hb{display:grid;grid-template-columns:minmax(96px,160px) 1fr auto;align-items:center;gap:12px;cursor:default}
+.hb .lab{font-size:14px;color:var(--ink);line-height:1.4}
+.hb .lab small{display:block;color:var(--muted);font-size:12px}
+.hb .tr{height:14px;background:var(--track);border-radius:4px;overflow:hidden;position:relative}
+.hb .fi{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:var(--s4);border-radius:4px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.hb.hl .fi{background:var(--brand)}
+.hb.g .fi{background:var(--gold)}
+.hb .val{font-size:14px;font-weight:600;min-width:72px;text-align:left;font-variant-numeric:tabular-nums;direction:ltr}
+.hb:hover .tr{outline:2px solid var(--line);outline-offset:2px}
+@media (max-width:560px){.hb{grid-template-columns:92px 1fr auto;gap:8px}.hb .val{min-width:54px;font-size:13px}}
+
+/* donut */
+.donut-row{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.donut{width:200px;height:200px;flex:none;position:relative}
+.donut svg{width:100%;height:100%;transform:rotate(-90deg)}
+.donut circle.seg{fill:none;stroke-width:26;transition:stroke-dasharray 1.3s cubic-bezier(.2,.8,.2,1);cursor:default}
+.donut .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.donut .center b{font-size:26px;line-height:1.2}
+.donut .center span{font-size:12.5px;color:var(--muted)}
+.lg{display:flex;flex-direction:column;gap:10px;flex:1;min-width:200px}
+.lg div{display:flex;align-items:center;gap:10px;font-size:14.5px}
+.lg i{width:14px;height:14px;border-radius:4px;flex:none}
+.lg .lv{margin-inline-start:auto;font-weight:600;font-variant-numeric:tabular-nums;direction:ltr}
+
+/* columns */
+.cols{display:flex;align-items:flex-end;gap:4px;height:200px;padding-top:10px;border-bottom:1px solid var(--line)}
+.cols .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative;cursor:default}
+.cols .c .b{width:100%;max-width:34px;background:var(--brand-2);border-radius:4px 4px 0 0;height:0;transition:height 1s cubic-bezier(.2,.8,.2,1)}
+.cols .c.pk .b{background:var(--brand)}
+.cols .c .t{position:absolute;bottom:calc(var(--h) + 4px);font-size:11.5px;font-weight:600;color:var(--ink);opacity:0;transition:opacity .4s .9s;direction:ltr}
+.in .cols .c .t{opacity:1}
+.cols-x{display:flex;gap:4px;margin-top:6px}
+.cols-x span{flex:1;text-align:center;font-size:11px;color:var(--muted)}
+
+/* stacked */
+.stk{display:flex;flex-direction:column;gap:12px}
+.stk .r{display:grid;grid-template-columns:minmax(90px,130px) 1fr auto;gap:12px;align-items:center}
+.stk .bar{display:flex;height:18px;border-radius:4px;overflow:hidden;background:var(--track);gap:2px}
+.stk .bar span{width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1);cursor:default}
+.stk .lab{font-size:14px}
+.stk .cnt{font-size:12.5px;color:var(--muted);direction:ltr}
+
+/* line */
+.linebox{position:relative}
+.linebox svg{width:100%;height:auto;display:block;overflow:visible}
+.linebox .ln{fill:none;stroke:var(--brand);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.linebox .ar{fill:var(--brand);opacity:.08}
+.linebox .grid line{stroke:var(--line);stroke-width:1}
+.linebox .ax{font-size:11px;fill:var(--muted);font-family:inherit}
+.linebox .avg{stroke:var(--gold);stroke-dasharray:5 5;stroke-width:1.5}
+.linebox .dot{fill:var(--surface);stroke:var(--brand);stroke-width:2}
+.linebox .xh{stroke:var(--muted);stroke-width:1;opacity:0}
+
+/* tooltip */
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 12px;border-radius:10px;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;max-width:260px;line-height:1.6}
+#tip.on{opacity:1;transform:none}
+
+/* steps / plan */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font-size:16px;color:var(--brand)}
+.mini p{margin:0;font-size:15px}
+.recs{counter-reset:r;list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.recs li{counter-increment:r;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 18px;padding-inline-start:60px;position:relative;color:var(--ink-2)}
+.recs li::before{content:counter(r);position:absolute;inset-inline-start:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.when{font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);white-space:nowrap}
+
+.final{background:var(--brand);color:#fff;border-radius:22px;padding:28px;margin:22px 0}
+.final p{color:rgba(255,255,255,.9)}
+.final h3{color:#fff;margin-top:0}
+:root[data-theme="dark"] .final{background:#213028}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .final{background:#213028}}
+
+footer{padding:40px 0 60px;color:var(--muted);font-size:13.5px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .hb .fi,.stk .bar span,.cols .c .b,.donut circle.seg{transition:none}
+  .hero svg.petals{animation:none}
+}
+@media print{
+  nav.toc,.theme-btn{display:none}
+  .rv{opacity:1;transform:none}
+  section{break-inside:avoid-page}
+}
+.card h4,.mini h4,.kpi .l,h2 .no{font-family:"Almarai","IBM Plex Sans Arabic",sans-serif}
+.card h4,.mini h4{font-weight:700}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+
+<header class="hero">
+  <svg class="petals" viewBox="0 0 200 200" aria-hidden="true"><g>
+    <ellipse cx="100" cy="50" rx="22" ry="48"/><ellipse cx="100" cy="150" rx="22" ry="48"/>
+    <ellipse cx="50" cy="100" rx="48" ry="22"/><ellipse cx="150" cy="100" rx="48" ry="22"/>
+    <ellipse cx="65" cy="65" rx="20" ry="44" transform="rotate(-45 65 65)"/><ellipse cx="135" cy="135" rx="20" ry="44" transform="rotate(-45 135 135)"/>
+    <ellipse cx="135" cy="65" rx="20" ry="44" transform="rotate(45 135 65)"/><ellipse cx="65" cy="135" rx="20" ry="44" transform="rotate(45 65 135)"/></g></svg>
+  <button class="theme-btn" id="themeBtn" type="button">الوضع الليلي</button>
+  <div class="wrap" style="position:relative">
+    <div class="eyebrow">دوكمنتيشن فلاورز | إدارة التخطيط والتطوير</div>
+    <h1>التقرير التحليلي الشامل لأداء الثلاجة وإدارة مخزون الورود الطبيعية</h1>
+    <div class="sub">نوفمبر 2026 | فرع خميس مشيط وأبها | نسخة موسعة للعرض على الإدارة العليا</div>
+    <div class="scope">نطاق التقرير: مشتريات الورد والموردون، حركة الوارد والصادر، الاستهلاك حسب القنوات والأصناف والألوان، التلف وأسبابه، الأرصدة والرقابة على المخزون، متابعة توصيات أكتوبر، التوصيات وخطة ديسمبر.</div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="أقسام التقرير"><div class="wrap" id="toc"></div></nav>
+
+<main class="wrap">
+
+<!-- 1 -->
+<section id="s1" data-t="الملخص">
+  <h2 class="rv"><span class="no">أولًا</span>الملخص التنفيذي</h2>
+
+<div class="kpis rv">
+    <div class="kpi hl"><div class="l">مشتريات الورد</div><div class="v"><span class="num" data-count="60051.61" data-dec="2">0</span><small>ريال</small></div></div>
+    <div class="kpi"><div class="l">الصادر بالأغصان</div><div class="v"><span class="num" data-count="12007">0</span><small>غصن</small></div></div>
+    <div class="kpi"><div class="l">تكلفة التالف التقديرية</div><div class="v"><span class="num" data-count="386.59" data-dec="2">0</span><small>ريال</small></div></div>
+    <div class="kpi"><div class="l">حصة المورد رفيق</div><div class="v"><span class="num" data-count="61.87" data-dec="2" data-suf="%">0</span></div></div>
+  </div>
+
+<div class="callout rv"><b>الحقيقة الأهم في نوفمبر:</b> الطلب نزل أسرع من الشراء. انخفض الصادر من الثلاجة 26.8%، بينما انخفضت مشتريات الأغصان 18.2% فقط. فارتفع رصيد الثلاجة الدفتري من 1,375 غصنًا نهاية أكتوبر إلى 1,904 أغصان نهاية نوفمبر (▲ 38%). وفي الوقت نفسه زاد الاعتماد على رفيق من 53.9% إلى 61.9%، وتراجعت المشتريات من إيتاء 62%، مع أن إيتاء أرخص في أصناف مشتركة وأعلى تقييمًا للجودة عند الاستلام.</div>
+
+<p class="rv">بلغت مشتريات الورد في نوفمبر 60,051.61 ريال (▼ 17.2% عن أكتوبر)، والصادر 12,007 أغصان (▼ 26.8%). وفي المقابل تحسّن التالف بوضوح: 75 غصنًا وحبتان بتكلفة تقديرية 386.59 ريال، أي نحو 0.6% من وارد الأغصان مقابل 0.9% في أكتوبر، وانخفض تالف الحبات من 29 إلى 2 فقط.</p>
+
+<div class="card rv">
+    <h4>حركة المخزون حسب الوحدة</h4>
+    <p class="cap">الوارد والصادر والتالف خلال نوفمبر — مرّر المؤشر على أي شريط لرؤية القيمة</p>
+    <div class="tbl-wrap" style="margin-top:0"><table>
+      <tr><th>نوع الحركة</th><th class="n">غصن</th><th class="n">ربطة</th><th class="n">حبة</th></tr>
+      <tr><td>الوارد</td><td class="n">12,570</td><td class="n">71</td><td class="n">188</td></tr>
+      <tr><td>الصادر</td><td class="n">12,007</td><td class="n">88</td><td class="n">171</td></tr>
+      <tr><td>التالف</td><td class="n">75</td><td class="n">0</td><td class="n">2</td></tr>
+    </table></div>
+    <div class="hbars" data-hbar='{"unit":"غصن","rows":[["الوارد",12570,"hl"],["الصادر",12007,""],["التالف",75,"g"]]}'></div>
+  </div>
+
+<p class="rv">الصورة إذن مختلفة عن أكتوبر: في أكتوبر صرفت الثلاجة أكثر مما اشترت وسحبت من مخزون سبتمبر، وفي نوفمبر اشترت أكثر مما صرفت بنحو 490 غصنًا. ومع تراجع الصرف في النصف الثاني من الشهر إلى 333 غصنًا يوميًا مقابل 468 في النصف الأول، لم تنخفض كميات الشراء بالسرعة نفسها.</p>
+</section>
+
+<!-- 2 -->
+<section id="s2" data-t="الاستهلاك">
+  <h2 class="rv"><span class="no">ثانيًا</span>الاستهلاك</h2>
+<h3 class="rv">2.1 حسب الصنف واللون</h3>
+<div class="card rv">
+    <h4>أعلى 10 أصناف وألوان صرفًا</h4>
+    <p class="cap">بالأغصان — مجموعها 6,002 غصن (50% من الصادر). لون كل شريط هو لون الورد نفسه</p>
+    <div class="hbars" data-hbar='{"unit":"غصن","rows":[["جوري أحمر",1170,"","","احمر"],["بيبي روز فوشي غامق",700,"","","فوشي غامق"],["بيبي روز دبل كلر",670,"","","دبل كلر"],["بيبي روز سكري",630,"","","سكري"],["بيبي جاردن وردي",522,"","","وردي"],["بيبي روز وردي",510,"","","وردي"],["بيبي روز أصفر",470,"","","اصفر"],["بيبي روز وردي فاتح",460,"","","وردي فاتح"],["بيبي روز أبيض",440,"","","ابيض"],["جوري أبيض",430,"","","ابيض"]]}'></div>
+  </div>
+
+<div class="tbl-wrap rv"><table>
+    <tr><th>الترتيب</th><th>الصنف</th><th>اللون</th><th class="n">نوفمبر</th><th class="n">أكتوبر</th><th class="n">التغير</th></tr>
+    <tr><td>1</td><td>جوري</td><td>أحمر</td><td class="n">1,170</td><td class="n">1,200</td><td class="n">▼ 2.5%</td></tr>
+    <tr><td>2</td><td>بيبي روز</td><td>فوشي غامق</td><td class="n">700</td><td class="n">827</td><td class="n">▼ 15.4%</td></tr>
+    <tr><td>3</td><td>بيبي روز</td><td>دبل كلر</td><td class="n">670</td><td class="n">1,020</td><td class="n">▼ 34.3%</td></tr>
+    <tr><td>4</td><td>بيبي روز</td><td>سكري</td><td class="n">630</td><td class="n">1,050</td><td class="n">▼ 40.0%</td></tr>
+    <tr><td>5</td><td>بيبي جاردن</td><td>وردي</td><td class="n">522</td><td class="n">540</td><td class="n">▼ 3.3%</td></tr>
+    <tr><td>6</td><td>بيبي روز</td><td>وردي</td><td class="n">510</td><td class="n">670</td><td class="n">▼ 23.9%</td></tr>
+    <tr><td>7</td><td>بيبي روز</td><td>أصفر</td><td class="n">470</td><td class="n">620</td><td class="n">▼ 24.2%</td></tr>
+    <tr><td>8</td><td>بيبي روز</td><td>وردي فاتح</td><td class="n">460</td><td class="n">720</td><td class="n">▼ 36.1%</td></tr>
+    <tr><td>9</td><td>بيبي روز</td><td>أبيض</td><td class="n">440</td><td class="n">870</td><td class="n">▼ 49.4%</td></tr>
+    <tr><td>10</td><td>جوري</td><td>أبيض</td><td class="n">430</td><td class="n">—</td><td class="n">جديد في القائمة</td></tr>
+    <tr class="total"><td></td><td>الإجمالي</td><td></td><td class="n">6,002</td><td></td><td></td></tr>
+  </table></div>
+
+<p class="rv">ثبت الجوري الأحمر تقريبًا (1,170 مقابل 1,200)، بمتوسط 39 غصنًا يوميًا، فهو الصنف الأكثر استقرارًا في الطلب. أما التراجع فتركّز في البيبي روز بألوانه الفاتحة: الأبيض ▼ 49%، والسكري ▼ 40%، والوردي الفاتح ▼ 36%، والدبل كلر ▼ 34%.</p>
+
+<div class="add rv"><div class="tag">ملاحظة</div>
+    <p style="margin:0">بلغ إجمالي البيبي روز 4,870 غصنًا، أي <b>40.6% من كل الأغصان المصروفة</b>، مقابل 7,207 أغصان في أكتوبر (▼ 32%). وهو أيضًا مصدر ثلثي التالف بالأغصان في نوفمبر (50 من 75 غصنًا). لذلك فإن ضبط كميات البيبي روز لكل لون على حدة هو أكبر رافعة في الثلاجة: كمية الشراء، والتالف، والتكلفة.</p>
+  </div>
+
+<h3 class="rv">2.2 حسب الوجهة (الموقع الإلكتروني والمحل)</h3>
+<div class="card rv">
+    <div class="donut-row">
+      <div class="donut" data-donut='{"total":12007,"center":"12,007","sub":"غصن مصروف","segs":[["الموقع الإلكتروني",7790,"var(--s1)"],["المحل",4217,"var(--s2)"]]}'></div>
+      <div class="lg" data-lg></div>
+    </div>
+  </div>
+
+<div class="tbl-wrap rv"><table>
+    <tr><th>وجهة الصرف</th><th class="n">نوفمبر</th><th class="n">النسبة</th><th class="n">أكتوبر</th><th class="n">التغير</th></tr>
+    <tr><td>الموقع الإلكتروني</td><td class="n">7,790</td><td class="n">64.9%</td><td class="n">12,430</td><td class="n">▼ 37.3%</td></tr>
+    <tr><td>المحل</td><td class="n">4,217</td><td class="n">35.1%</td><td class="n">3,834</td><td class="n">▲ 10.0%</td></tr>
+    <tr class="total"><td>الإجمالي</td><td class="n">12,007</td><td class="n">100%</td><td class="n">16,414</td><td class="n">▼ 26.8%</td></tr>
+  </table></div>
+
+<p class="rv">التراجع كله تقريبًا من الموقع الإلكتروني (▼ 37%)، وهو متسق مع انخفاض طلبات المتجر الإلكتروني في سلة بنحو 30% في الشهر نفسه. أما المحل فنما 10% وارتفعت حصته من 23% إلى 35%. ولذلك لم يعد صحيحًا تخطيط شراء الورد على أساس الموقع وحده؛ فالمحل أصبح يستهلك أكثر من ثلث الثلاجة.</p>
+<p class="rv">كما صُرف للموقع 57 ربطة و82 حبة، وللمحل 31 ربطة و89 حبة. ولم تُسجَّل في نوفمبر أي حركة «أخرى».</p>
+
+<div class="add rv"><div class="tag">ملاحظة — الصرف اليومي</div>
+    <div class="card" style="margin:8px 0 12px">
+      <h4>الأغصان المصروفة يوميًا — نوفمبر 2026</h4>
+      <p class="cap">الخط المتقطع = المتوسط اليومي (400 غصن). مرّر المؤشر على الخط لرؤية كل يوم.</p>
+      <div class="linebox" id="dailyLine"></div>
+    </div>
+    <p style="margin:0">يتراوح الصرف اليومي بين 131 غصنًا (20 نوفمبر) و785 غصنًا (3 نوفمبر)، بمتوسط 400 غصن. والأهم أن متوسط <b>النصف الأول 468 غصنًا</b> مقابل <b>333 في النصف الثاني</b> (▼ 29%). وأعلى أيام الأسبوع صرفًا في المتوسط <b>الأربعاء (522)</b> ثم الخميس (488)، وأقلها <b>الجمعة (269)</b>.</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="s3" data-t="التالف">
+  <h2 class="rv"><span class="no">ثالثًا</span>التالف</h2>
+<p class="rv">بلغ التالف 75 غصنًا وحبتين في 22 سجلًا، بتكلفة تقديرية 386.59 ريال، أي أقل من نصف تكلفة أكتوبر. ولم يُسجَّل أي تالف بالربطات. وانخفاض تالف الحبات من 29 إلى 2 يوافق توصية أكتوبر بشراء دوار الشمس والهيدرنجا بدفعات صغيرة.</p>
+
+<div class="add rv"><div class="tag">ملاحظة</div>
+    <p>نسبة الهالك من الوارد لكل وحدة:</p>
+    <div class="kpis" style="margin:6px 0 10px">
+      <div class="kpi"><div class="l">الهالك من وارد الأغصان</div><div class="v"><span class="num" data-count="0.60" data-dec="2" data-suf="%">0</span></div></div>
+      <div class="kpi"><div class="l">الهالك من وارد الحبات</div><div class="v"><span class="num" data-count="1.06" data-dec="2" data-suf="%">0</span></div></div>
+      <div class="kpi"><div class="l">الهالك من وارد الربطات</div><div class="v"><span class="num" data-count="0" data-suf="%">0</span></div></div>
+    </div>
+    <p style="margin:0">وفي أكتوبر كانت النسب 0.9% للأغصان و22.5% للحبات.</p>
+  </div>
+
+<h3 class="rv">3.1 التالف حسب الصنف واللون</h3>
+<div class="card rv">
+    <h4>التالف بالأغصان حسب الصنف واللون</h4>
+    <p class="cap">لون كل شريط هو لون الورد نفسه</p>
+    <div class="hbars" data-hbar='{"unit":"غصن","rows":[["بيبي روز أصفر",18,"","","اصفر"],["بيبي روز دبل كلر",13,"","","دبل كلر"],["بيبي روز أحمر",10,"","","احمر"],["جربيرا أبيض",7,"","","ابيض"],["جربيرا سكري",6,"","","سكري"],["توليب أبيض",4,"","","ابيض"],["بيبي روز سكري",4,"","","سكري"],["توليب أصفر",3,"","","اصفر"],["جربيرا أحمر",3,"","","احمر"],["بيبي روز فوشي غامق",3,"","","فوشي غامق"]]}'></div>
+  </div>
+
+<div class="tbl-wrap rv"><table>
+    <tr><th>الصنف</th><th>اللون</th><th class="n">التالف</th><th class="n">التكلفة</th><th>الأسباب المسجلة</th></tr>
+    <tr><td>بيبي روز</td><td>أصفر</td><td class="n">18 غصنًا</td><td class="n">75.78</td><td>ذبول طبيعي في 3 سجلات، وعدم استخدام في الثلاجة الصغيرة في سجلين</td></tr>
+    <tr><td>بيبي روز</td><td>دبل كلر</td><td class="n">13 غصنًا</td><td class="n">54.08</td><td>عدم استخدام في الثلاجة الصغيرة (سجلان)، وسوء تعامل مع المنسق</td></tr>
+    <tr><td>بيبي روز</td><td>أحمر</td><td class="n">10 أغصان</td><td class="n">41.52</td><td>ذبول طبيعي، وسوء تعامل مع المنسق</td></tr>
+    <tr><td>جربيرا</td><td>أبيض</td><td class="n">7 أغصان</td><td class="n">37.71</td><td>ذبول طبيعي</td></tr>
+    <tr><td>هيدرنجا</td><td>أزرق</td><td class="n">حبتان</td><td class="n">37.22</td><td>وصلت ذابلة من المورد (فلوراناو) — الحالة الوحيدة قبل الخروج</td></tr>
+    <tr><td>جربيرا</td><td>سكري</td><td class="n">6 أغصان</td><td class="n">31.56</td><td>ذبول طبيعي</td></tr>
+    <tr><td>توليب</td><td>أبيض</td><td class="n">4 أغصان</td><td class="n">26.93</td><td>أكثر من أسبوع في الثلاجة الصغيرة</td></tr>
+    <tr><td>توليب</td><td>أصفر</td><td class="n">3 أغصان</td><td class="n">20.14</td><td>أكثر من نصف شهر في الثلاجة الصغيرة دون استخدام</td></tr>
+    <tr><td>بيبي روز</td><td>سكري</td><td class="n">4 أغصان</td><td class="n">16.53</td><td>أربعة أيام خارج الثلاجة دون استخدام</td></tr>
+    <tr><td>جربيرا</td><td>أحمر</td><td class="n">3 أغصان</td><td class="n">16.10</td><td>ذبول طبيعي</td></tr>
+    <tr><td>بيبي روز</td><td>فوشي غامق</td><td class="n">3 أغصان</td><td class="n">12.80</td><td>ذبول طبيعي</td></tr>
+    <tr><td>بيبي روز</td><td>أورنج</td><td class="n">غصنان</td><td class="n">8.62</td><td>ذبول طبيعي</td></tr>
+    <tr><td>كريز هولندي</td><td>أبيض</td><td class="n">غصنان</td><td class="n">7.60</td><td>تكسّر الأغصان</td></tr>
+    <tr class="total"><td>الإجمالي</td><td></td><td class="n">75 غصنًا وحبتان</td><td class="n">386.59</td><td></td></tr>
+  </table></div>
+
+<h3 class="rv">3.2 أسباب التلف</h3>
+<div class="card rv">
+    <h4>تكلفة التالف حسب السبب</h4>
+    <p class="cap">بالريال — 22 سجلًا</p>
+    <div class="hbars" data-hbar='{"unit":"ريال","dec":2,"rows":[["ذبول طبيعي",169.65,"","11 سجلًا · 36 غصنًا"],["عدم الاستخدام في الثلاجة الصغيرة أو خارجها",134.72,"hl","7 سجلات · 28 غصنًا"],["سوء تعامل مع المنسق وتكسّر",45.00,"","3 سجلات · 11 غصنًا"],["من المورد",37.22,"g","سجل واحد · حبتان"]]}'></div>
+  </div>
+
+<h4 class="sub4 rv">الثلاجة الصغيرة: التوصية لم تُنفَّذ</h4>
+<p class="rv">أوصى تقرير أكتوبر بمتابعة الثلاجة الصغيرة يوميًا. ومع ذلك تكررت في نوفمبر سبع حالات لورد أُخرج ولم يُستخدم حتى تلف، وبعضه بقي أكثر من أسبوع أو نصف شهر، وفي إحداها كتب مسؤول الثلاجة صراحة أن المنسقين «يستعملون غيرها». هذه الحالات تمثل 34.8% من تكلفة التالف، وهي الجزء القابل للمنع بالكامل.</p>
+
+<h4 class="sub4 rv">سوء التعامل</h4>
+<p class="rv">ظهر لأول مرة سبب «سوء تعامل مع المنسق» في سجلين (8 و30 نوفمبر)، أحدهما لبيبي روز ظل يخرج من الثلاجة ويعود أكثر من خمسة أيام. وهذا يحتاج قاعدة واضحة: ما يخرج للإنتاج لا يعود إلى الثلاجة الرئيسية.</p>
+
+<h4 class="sub4 rv">الذبول الطبيعي</h4>
+<p class="rv">ما زال «ذبول طبيعي» السبب الأكثر تسجيلًا (11 سجلًا)، وكلها بعد الخروج. والوصف وحده لا يكفي لمعرفة هل بدأ الذبول من عمر الدفعة عند الاستلام أم من مدة بقائها في الإنتاج.</p>
+
+<h3 class="rv">3.3 مرحلة تسجيل التلف</h3>
+<div class="card rv">
+    <h4>سجلات التلف حسب المرحلة</h4>
+    <p class="cap">عدد السجلات (22 سجلًا)</p>
+    <div class="hbars" data-hbar='{"unit":"سجل","rows":[["قبل الخروج",1,"hl","4.5%"],["بعد الخروج",21,"","95.5%"]]}'></div>
+  </div>
+<p class="rv">في أكتوبر كان 43% من سجلات التلف قبل الخروج، وأغلبها من دفعة كينيا القديمة. وفي نوفمبر أصبح التلف كله تقريبًا بعد الخروج، أي في مرحلة الإنتاج. وهذا لا يعني أن الإنتاج سبّبه بالضرورة، لكنه يعني أن الرقابة يجب أن تنتقل من الثلاجة الرئيسية إلى ما بعد الصرف.</p>
+
+<h3 class="rv">3.4 التالف اليومي</h3>
+<div class="card rv">
+    <h4>الأغصان التالفة يوميًا</h4>
+    <p class="cap">الأيام التي سُجل فيها تلف — مرّر المؤشر لرؤية الربطات والحبات</p>
+    <div id="dmgCols"></div>
+  </div>
+<div class="tbl-wrap rv"><table id="dmgTbl">
+    <tr><th>التاريخ</th><th class="n">أغصان</th><th class="n">ربطات</th><th class="n">حبات</th></tr>
+  </table></div>
+<p class="rv">أعلى يوم كان 18 نوفمبر (12 غصنًا من البيبي روز الدبل كلر والجربيرا). والتلف موزع على 13 يومًا دون تركّز في دفعة واحدة كما حدث في أكتوبر.</p>
+</section>
+
+<!-- 4 -->
+<section id="s4" data-t="الموردون">
+  <h2 class="rv"><span class="no">رابعًا</span>مشتريات الورد والموردون</h2>
+<p class="rv">بلغ إجمالي مشتريات الورد المسجلة في الثلاجة 60,051.61 ريال، في 280 سطر استلام. وكل المشتريات محلية المنشأ في سجل النظام.</p>
+
+<div class="card rv">
+    <h4>حصص الموردين من قيمة المشتريات</h4>
+    <p class="cap">بالريال — رفيق والورد الأصفر معًا 83.9%</p>
+    <div class="hbars" data-hbar='{"unit":"ريال","dec":2,"rows":[["رفيق",37155.35,"hl","61.87%"],["الورد الأصفر",13229.60,"","22.03%"],["فلوراناو",4871.75,"","8.11%"],["إيتاء",3807.42,"","6.34%"],["أزهار النجوم",632.50,"","1.05%"],["روز كلاود",355.00,"","0.59%"]]}'></div>
+  </div>
+
+<div class="tbl-wrap rv"><table>
+    <tr><th>الترتيب</th><th>المورد</th><th class="n">نوفمبر</th><th class="n">النسبة</th><th class="n">أكتوبر</th><th class="n">التغير</th></tr>
+    <tr><td>1</td><td>رفيق</td><td class="n">37,155.35</td><td class="n">61.87%</td><td class="n">39,085.63</td><td class="n">▼ 4.9%</td></tr>
+    <tr><td>2</td><td>الورد الأصفر</td><td class="n">13,229.60</td><td class="n">22.03%</td><td class="n">12,547.65</td><td class="n">▲ 5.4%</td></tr>
+    <tr><td>3</td><td>فلوراناو</td><td class="n">4,871.75</td><td class="n">8.11%</td><td class="n">4,368.96</td><td class="n">▲ 11.5%</td></tr>
+    <tr><td>4</td><td>إيتاء</td><td class="n">3,807.42</td><td class="n">6.34%</td><td class="n">9,924.96</td><td class="n">▼ 61.6%</td></tr>
+    <tr><td>5</td><td>أزهار النجوم</td><td class="n">632.50</td><td class="n">1.05%</td><td class="n">5,214.67</td><td class="n">▼ 87.9%</td></tr>
+    <tr><td>6</td><td>روز كلاود</td><td class="n">355.00</td><td class="n">0.59%</td><td class="n">103.50</td><td class="n">—</td></tr>
+    <tr><td>7</td><td>فرح الأحمدي</td><td class="n">—</td><td class="n">—</td><td class="n">1,242.00</td><td class="n">توقف</td></tr>
+    <tr class="total"><td></td><td>الإجمالي</td><td class="n">60,051.61</td><td class="n">100%</td><td class="n">72,487.38</td><td class="n">▼ 17.2%</td></tr>
+  </table></div>
+
+<div class="callout rv"><b>التركّز زاد بدل أن ينخفض:</b> أوصى تقرير أكتوبر بتنويع الموردين. لكن مشتريات رفيق انخفضت 4.9% فقط بينما انخفض الإجمالي 17.2%، فارتفعت حصته إلى 61.9%. وكان الانخفاض كله تقريبًا على حساب إيتاء وأزهار النجوم.</div>
+
+<h4 class="sub4 rv">مقارنة الأسعار للصنف نفسه بين الموردين</h4>
+<p class="rv">يكشف نوفمبر أن رفيق ليس مورد الورد الهولندي الصعب فقط، بل يورّد أيضًا أصنافًا متوفرة لدى موردين محليين بسعر أقل:</p>
+<div class="tbl-wrap rv"><table>
+    <tr><th>الصنف</th><th class="n">كمية رفيق</th><th class="n">سعر رفيق</th><th class="n">أقل سعر لدى غيره</th><th>المورد البديل</th><th class="n">الفرق</th></tr>
+    <tr><td>جربيرا (كل الألوان)</td><td class="n">658</td><td class="n">6.00 تقريبًا</td><td class="n">4.53–4.67</td><td>إيتاء</td><td class="n">رفيق أغلى ~30%</td></tr>
+    <tr><td>دوار الشمس</td><td class="n">150 حبة</td><td class="n">6.21</td><td class="n">4.02</td><td>الورد الأصفر (10 حبات فقط)</td><td class="n">▲ 54%</td></tr>
+    <tr><td>ليليوم</td><td class="n">150</td><td class="n">5.18</td><td class="n">4.22 / 4.60</td><td>فلوراناو / إيتاء</td><td class="n">▲ 12–23%</td></tr>
+    <tr><td>كريز فوشي</td><td class="n">180</td><td class="n">3.55</td><td class="n">2.30</td><td>فلوراناو</td><td class="n">▲ 54%</td></tr>
+    <tr><td>جوري أحمر</td><td class="n">740</td><td class="n">3.15</td><td class="n">2.88</td><td>أزهار النجوم</td><td class="n">▲ 9%</td></tr>
+    <tr><td>بيبي روز فوشي فاتح</td><td class="n">280</td><td class="n">4.53</td><td class="n">3.74</td><td>إيتاء</td><td class="n">▲ 21%</td></tr>
+  </table></div>
+<p class="rv">لو اشتُريت كميات رفيق من هذه الأصناف المشتركة بأقل سعر ظهر لدى مورد آخر في الشهر نفسه، لكان الوفر نحو <b>3,883 ريال في نوفمبر وحده، أي 10.5% من مشتريات رفيق</b>، وهو عشرة أضعاف تكلفة التالف في الشهر. هذا الرقم حسابي، وتحقيقه يتوقف على توفر الكمية لدى البديل وتساوي الدرجة والجودة.</p>
+
+<div class="add rv"><div class="tag">ملاحظة — جودة الاستلام حسب المورد</div>
+    <div class="card" style="margin:8px 0 12px">
+      <div class="legend-add" style="margin:0 0 14px">
+        <span><i style="background:var(--s3)"></i>ممتازة</span><span><i style="background:var(--s4)"></i>جيدة</span><span><i style="background:var(--s2)"></i>متوسطة</span><span><i style="background:var(--warn)"></i>ضعيفة</span>
+      </div>
+      <div class="stk" data-stk='[["رفيق",168,[33,131,4,0]],["الورد الأصفر",58,[20,36,1,1]],["إيتاء",33,[17,15,1,0]],["فلوراناو",17,[0,16,1,0]]]'></div>
+    </div>
+    <p style="margin:0">بقي <b>إيتاء</b> الأعلى في نسبة الاستلام «ممتازة» (52%)، ثم الورد الأصفر (34%)، ثم رفيق (20%، وتحسّن من 14% في أكتوبر). أي أن المورد الذي قلّت المشتريات منه أكثر من غيره هو الأرخص في أصناف مشتركة والأعلى تقييمًا عند الاستلام.</p>
+  </div>
+
+<h4 class="sub4 rv">تغيّر أسعار الشراء عن أكتوبر</h4>
+<div class="tbl-wrap rv"><table>
+    <tr><th>الصنف</th><th class="n">الكمية نوفمبر</th><th class="n">متوسط أكتوبر</th><th class="n">متوسط نوفمبر</th><th class="n">التغير</th></tr>
+    <tr><td>ليليوم</td><td class="n">330</td><td class="n">3.84</td><td class="n">4.82</td><td class="n">▲ 25.5%</td></tr>
+    <tr><td>قرنفل أخضر</td><td class="n">280</td><td class="n">3.45</td><td class="n">4.17</td><td class="n">▲ 20.9%</td></tr>
+    <tr><td>كريز فوشي</td><td class="n">400</td><td class="n">3.20</td><td class="n">3.53</td><td class="n">▲ 10.3%</td></tr>
+    <tr><td>بيبي جاردن وردي</td><td class="n">390</td><td class="n">4.86</td><td class="n">5.26</td><td class="n">▲ 8.2%</td></tr>
+    <tr><td>جوري أبيض</td><td class="n">480</td><td class="n">2.85</td><td class="n">3.03</td><td class="n">▲ 6.3%</td></tr>
+    <tr><td>توليب أصفر</td><td class="n">200</td><td class="n">6.53</td><td class="n">6.93</td><td class="n">▲ 6.1%</td></tr>
+    <tr><td>جوري أحمر</td><td class="n">1,180</td><td class="n">2.97</td><td class="n">3.09</td><td class="n">▲ 4.0%</td></tr>
+    <tr><td>بيبي روز (أعلى 6 ألوان)</td><td class="n">3,520</td><td class="n">4.16–4.30</td><td class="n">4.16–4.30</td><td class="n">شبه ثابت</td></tr>
+  </table></div>
+<p class="rv">أسعار البيبي روز مستقرة. أما الارتفاعات فتركزت في الليليوم والقرنفل الأخضر والكريز، وارتفاع الليليوم يعود جزئيًا إلى شراء نصفه تقريبًا من رفيق بسعر 5.18.</p>
+
+<h4 class="sub4 rv">نواقص الفواتير قيد المتابعة</h4>
+<ul class="bul rv">
+    <li>رفيق — دوار الشمس، 12 نوفمبر: استُلم 20 حبة من 30 في الفاتورة.</li>
+    <li>فلوراناو — هيدرنجا أخضر، 18 نوفمبر: استُلم 5 حبات من 10 في الفاتورة.</li>
+  </ul>
+<p class="rv">كلاهما «قيد المتابعة مع المورد» حتى نهاية الشهر، ويُغلقان بتعويض أو خصم موثق قبل سداد الفاتورتين.</p>
+</section>
+
+<!-- 5 -->
+<section id="s5" data-t="المخزون">
+  <h2 class="rv"><span class="no">خامسًا</span>المخزون والأرصدة</h2>
+<div class="callout rv"><b>معادلة الثلاجة:</b> ما في الثلاجة أول الشهر + ما اشتُري − ما صُرف − التالف = ما يتبقى آخر الشهر.</div>
+
+<div class="tbl-wrap rv"><table>
+    <tr><th>الرصيد الدفتري</th><th class="n">نهاية أكتوبر</th><th class="n">نهاية نوفمبر</th><th class="n">التغير</th></tr>
+    <tr><td>أغصان</td><td class="n">1,375</td><td class="n">1,904</td><td class="n">▲ 38.5%</td></tr>
+    <tr><td>قيمتها التقديرية (ريال)</td><td class="n">6,276</td><td class="n">9,947</td><td class="n">▲ 58.5%</td></tr>
+    <tr><td>حبات</td><td class="n">9</td><td class="n">24</td><td class="n"></td></tr>
+    <tr><td>ربطات</td><td class="n">24</td><td class="n">7</td><td class="n"></td></tr>
+  </table></div>
+
+<p class="rv">رصيد 1,904 أغصان يكفي نحو 4.8 أيام بمتوسط صرف نوفمبر. ليس رقمًا كبيرًا بحد ذاته، لكن اتجاهه هو المهم: ارتفعت قيمة الورد في الثلاجة نحو 3,700 ريال خلال شهر انخفض فيه الطلب، والورد سلعة لا تحتمل التخزين.</p>
+
+<div class="add rv"><div class="tag">ملاحظة — أصناف بلا أي صرف في نوفمبر</div>
+    <p>12 صنفًا لها رصيد في نهاية نوفمبر ولم يُصرف منها شيء طوال الشهر، بقيمة تقديرية 1,211 ريال، أبرزها: كريسبديا (55 غصنًا، 237 ريال)، استبلي وردي (50، 189)، بانيكم (50، 181)، بامبو (10، 173)، كريز ديكو (10، 92)، كريز كاليستفوس أبيض (27، 81)، كريز هولندي أخضر (15، 80)، جربيرا موف (17، 78).</p>
+    <p style="margin:0">هذه إما بقيت في الثلاجة وتحتاج تصريفًا أو تسجيل تلف، وإما صُرفت فعلًا ولم يُسجَّل خروجها. والجرد وحده يحسم ذلك.</p>
+  </div>
+
+<div class="add rv"><div class="tag">ملاحظة — أرصدة سالبة</div>
+    <p style="margin:0">9 أصناف رصيدها الدفتري سالب نهاية نوفمبر، أي أن المسجل خروجًا أكثر من المسجل دخولًا: بيبي روز أحمر (−21)، بيبي روز أصفر (−11)، جربيرا سكري (−11)، جربيرا أحمر (−10)، بيبي روز سكري (−9)، كريز أصفر (−6)، قرنفل موف (−4)، هيدرنجا سماوي (−4 حبات)، استوميريا «وردى» (−3). وكانت 6 أصناف في أكتوبر. السبب غالبًا خطأ إدخال في اللون أو الصنف عند الدخول أو الخروج (مثل «وردى» و«وردي»)، وهذا يعني أن رصيد هذه الأصناف في النظام غير صحيح الآن.</p>
+  </div>
+
+<p class="rv"><b>الناقص فعليًا ما زال الجرد:</b> لم تُسجَّل في نوفمبر أي حركة «تسوية جرد»، مع أن تقرير أكتوبر أوصى بجرد ختامي شهري. فالرصيد الظاهر في النظام رصيد محسوب لا معدود.</p>
+</section>
+
+<!-- 6 -->
+<section id="s6" data-t="التوصيات">
+  <h2 class="rv"><span class="no">سادسًا</span>توصيات إدارة التخطيط والتطوير وخطة ديسمبر</h2>
+
+<h3 class="rv">6.1 متابعة توصيات أكتوبر</h3>
+<div class="tbl-wrap rv"><table>
+    <tr><th>التوصية</th><th>ما حدث في نوفمبر</th><th>الحكم</th></tr>
+    <tr><td>شراء دوار الشمس والهيدرنجا بدفعات صغيرة</td><td>تالف الحبات من 29 إلى 2</td><td>نُفّذت</td></tr>
+    <tr><td>توحيد أسماء الموردين والأصناف</td><td>الأصناف المكررة اختفت، لكن «الورد الأصفر» ما زال باسمين، و«روزكلاود» بلا مسافة</td><td>جزئيًا</td></tr>
+    <tr><td>متابعة الثلاجة الصغيرة يوميًا</td><td>7 حالات تلف بسبب عدم الاستخدام (34.8% من التكلفة)</td><td>لم تُنفَّذ</td></tr>
+    <tr><td>تنويع موردي الورد</td><td>حصة رفيق من 53.9% إلى 61.9%</td><td>عكس المطلوب</td></tr>
+    <tr><td>جرد ختامي شهري وتسوية</td><td>لا توجد أي تسوية جرد</td><td>لم تُنفَّذ</td></tr>
+    <tr><td>خطة شراء أسبوعية حسب الاستهلاك</td><td>الشراء انخفض 18% والصرف 27%، والرصيد ارتفع 38%</td><td>لم تُنفَّذ</td></tr>
+  </table></div>
+
+<h3 class="rv">6.2 التوصيات</h3>
+<ol class="recs rv">
+    <li><b>ربط كمية الشراء الأسبوعية برصيد الثلاجة واستهلاك الأسبوع السابق.</b> لا يُطلب صنف ولون إلا بعد خصم رصيده الحالي من صرف الأسبوع الماضي. هذا وحده كان سيمنع ارتفاع الرصيد 38% في شهر انخفض فيه الطلب.</li>
+    <li><b>نقل الأصناف المشتركة من رفيق إلى الأرخص بشرط الجودة.</b> البداية بالجربيرا (إيتاء أرخص ~30% وأعلى تقييمًا)، ثم الليليوم والكريز (فلوراناو)، ودوار الشمس. ويبقى رفيق لما لا يتوفر إلا عنده. الأثر الحسابي في نوفمبر: نحو 3,883 ريال.</li>
+    <li><b>إلغاء الثلاجة الصغيرة كمخزن مفتوح.</b> يُصرف للإنتاج يوميًا ما يكفي طلبات اليوم فقط، وما يبقى آخر اليوم يُسجَّل: إعادة، أو تالف، أو يُستخدم أولًا في اليوم التالي. ولا يُصرف لون من الثلاجة الرئيسية وهو موجود في الثلاجة الصغيرة.</li>
+    <li><b>جرد فعلي آخر كل شهر يُسجَّل في النظام.</b> يبدأ بجرد 31 ديسمبر، مع تصحيح الأصناف التسعة ذات الرصيد السالب والأصناف الاثني عشر الراكدة قبله.</li>
+    <li><b>التخطيط للمحل كقناة مستقلة.</b> أصبح المحل 35% من الصرف وينمو، فيُحسب احتياجه الأسبوعي منفصلًا عن الموقع.</li>
+    <li><b>قائمة منسدلة ثابتة للموردين والألوان في نظام الثلاجة.</b> لمنع تكرار الأسماء والألوان («الوردالاصفر»، «وردى») التي تسبب الأرصدة السالبة.</li>
+  </ol>
+
+<h3 class="rv">6.3 خطة العمل لشهر ديسمبر 2026</h3>
+<div class="tbl-wrap rv"><table>
+    <tr><th>الإجراء</th><th>المسؤول المقترح</th><th>الموعد</th></tr>
+    <tr><td>تصحيح الأرصدة السالبة والأصناف الراكدة</td><td>مسؤول الثلاجة</td><td>الأسبوع الأول</td></tr>
+    <tr><td>إضافة القوائم المنسدلة للموردين والألوان</td><td>مسؤول النظام</td><td>الأسبوع الأول</td></tr>
+    <tr><td>تجربة الجربيرا والليليوم من إيتاء وفلوراناو بدل رفيق</td><td>المشتريات</td><td>الأسبوع الأول والثاني</td></tr>
+    <tr><td>قاعدة الصرف اليومي للإنتاج وإقفال الثلاجة الصغيرة يوميًا</td><td>مدير الإنتاج ومسؤول الثلاجة</td><td>يوميًا</td></tr>
+    <tr><td>طلب أسبوعي مبني على الرصيد وصرف الأسبوع السابق، للموقع والمحل كلٌّ على حدة</td><td>المشتريات والإنتاج</td><td>أسبوعيًا</td></tr>
+    <tr><td>إغلاق نواقص فاتورتي رفيق وفلوراناو</td><td>المشتريات</td><td>قبل السداد</td></tr>
+    <tr><td>جرد فعلي وتسجيل التسوية</td><td>مسؤول الثلاجة والجهة المالية</td><td>31 ديسمبر</td></tr>
+    <tr><td>قياس الأثر في تقرير ديسمبر</td><td>إدارة التخطيط والتطوير</td><td>بداية يناير</td></tr>
+  </table></div>
+
+<h3 class="rv">6.4 مؤشرات المتابعة (خط الأساس نوفمبر)</h3>
+<div class="tbl-wrap rv"><table>
+    <tr><th>المؤشر</th><th>نوفمبر</th><th>المستهدف لديسمبر</th></tr>
+    <tr><td>حصة رفيق من المشتريات</td><td class="n">61.9%</td><td>أقل من 55%</td></tr>
+    <tr><td>الرصيد الدفتري للأغصان نهاية الشهر</td><td class="n">1,904</td><td>لا يزيد عن 3 أيام صرف</td></tr>
+    <tr><td>تكلفة التالف بسبب عدم الاستخدام</td><td class="n">134.72 ريال</td><td>صفر</td></tr>
+    <tr><td>أصناف برصيد سالب</td><td class="n">9</td><td>صفر</td></tr>
+    <tr><td>تسويات جرد مسجلة</td><td class="n">0</td><td>جرد واحد على الأقل</td></tr>
+    <tr><td>نسبة الهالك من وارد الأغصان</td><td class="n">0.60%</td><td>أقل من 1%</td></tr>
+  </table></div>
+</section>
+
+<!-- 7 -->
+<section id="s7" data-t="الخلاصة">
+  <h2 class="rv"><span class="no">سابعًا</span>الخلاصة</h2>
+<p class="rv">تحسّن التالف في نوفمبر تحسنًا حقيقيًا، وخاصة في الحبات بعد تطبيق الشراء بدفعات صغيرة. لكن المشكلة انتقلت من الهدر إلى الشراء: انخفض الطلب، خاصة من الموقع الإلكتروني في النصف الثاني من الشهر، ولم تنخفض كميات الشراء بالقدر نفسه، فارتفع الرصيد. وزاد الاعتماد على رفيق في أصناف يتوفر بعضها لدى موردين أرخص وأعلى تقييمًا.</p>
+<p class="rv">ومع أن المحل أصبح يستهلك أكثر من ثلث الثلاجة، ما زال الشراء يُخطط بلا فصل بين القناتين. كما أن غياب الجرد والأرصدة السالبة يعنيان أن رصيد النظام لا يصلح بعد مرجعًا لقرار الشراء.</p>
+
+<div class="final rv">
+    <p style="margin:0;font-size:17.5px">المطلوب في ديسمبر ثلاثة أمور: شراء أسبوعي مبني على الرصيد الفعلي، ونقل الأصناف المشتركة إلى المورد الأرخص بشرط الجودة، وجرد يجعل رقم النظام هو الرقم الحقيقي. بهذه الثلاثة يتحول النظام من سجل لما حدث إلى أداة تقرر ما يُشترى.</p>
+  </div>
+
+<p class="rv" style="font-size:14px;color:var(--muted)">مصدر البيانات: نظام مخزون ثلاجة الورد، حركات نوفمبر 2026 (1,396 حركة: 280 دخول، 1,094 خروج، 22 تالف). أرقام أكتوبر في المقارنة مأخوذة من تقرير أكتوبر المنشور، أما مقارنة الأسعار والأرصدة فمن بيانات النظام الحالية. التكاليف شاملة الشحن وفق احتساب النظام. وأُدمجت أسماء «الورد الأصفر» المكررة في مورد واحد.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">دوكمنتيشن فلاورز | إدارة التخطيط والتطوير — التقرير التحليلي لأداء الثلاجة، نوفمبر 2026</div></footer>
+
+<script>
+(function(){
+  const fmt=(v,d=0)=>Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+  const tip=document.getElementById('tip');
+  function showTip(e,html){tip.innerHTML=html;tip.classList.add('on');moveTip(e)}
+  function moveTip(e){const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX-w/2,y=e.clientY-h-14;x=Math.max(8,Math.min(innerWidth-w-8,x));if(y<8)y=e.clientY+18;tip.style.left=x+'px';tip.style.top=y+'px'}
+  function hideTip(){tip.classList.remove('on')}
+  function bindTip(el,html){el.addEventListener('mouseenter',e=>showTip(e,html));el.addEventListener('mousemove',moveTip);el.addEventListener('mouseleave',hideTip);el.addEventListener('touchstart',e=>{showTip(e.touches[0],html);setTimeout(hideTip,2200)},{passive:true})}
+
+  // theme toggle
+  const root=document.documentElement,btn=document.getElementById('themeBtn');
+  function isDark(){const t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+  function label(){btn.textContent=isDark()?'الوضع النهاري':'الوضع الليلي'}
+  try{const s=localStorage.getItem('fr-theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  label();
+  btn.addEventListener('click',()=>{const n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('fr-theme',n)}catch(e){}label()});
+
+  // flower colors (same as September report)
+  const FC={"ابيض":"#F4F1E8","وردي":"#EE9AB5","سكري":"#F3C3BA","احمر":"#C0283A","اصفر":"#F2C94C","فوشي":"#D63384","فوشي غامق":"#9E1F60","فوشي فاتح":"#F07AB4","موف":"#9B7BC4","اورنج":"#EE8A3B","اخضر":"#7FA65A","دبل كلر":"#E8A23F","وردي فاتح":"#F8D0DD","اسود":"#2E2A2B","سماوي":"#86C2E4","—":"#B7BFB3"};
+  const LIGHT=['ابيض','سكري','وردي فاتح','اصفر'];
+  const flBg=c=>c==='دبل كلر'?'linear-gradient(90deg,#F2C94C,#E0607E)':(FC[c]||'#B7BFB3');
+  // hbars
+  document.querySelectorAll('[data-hbar]').forEach(box=>{
+    const cfg=JSON.parse(box.dataset.hbar),max=Math.max(...cfg.rows.map(r=>r[1])),d=cfg.dec||0;
+    cfg.rows.forEach(([lab,val,cls,note,col])=>{
+      const row=document.createElement('div');row.className='hb '+(cls||'');
+      row.innerHTML=`<div class="lab">${lab}${note?`<small>${note}</small>`:''}</div><div class="tr"><div class="fi" data-w="${(val/max*100).toFixed(2)}"${col?` style="background:${flBg(col)};${LIGHT.includes(col)?'box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)':col==='اسود'?'box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)':''}"`:''}></div></div><div class="val">${fmt(val,Number.isInteger(val)?0:d)}</div>`;
+      bindTip(row,`<b>${lab}</b><br>${fmt(val,Number.isInteger(val)?0:d)} ${cfg.unit}${note?'<br>'+note:''}`);
+      box.appendChild(row);
+    });
+    box.classList.add('anim');
+  });
+
+  // stacked quality
+  const qn=['ممتازة','جيدة','متوسطة','ضعيفة'],qc=['var(--s3)','var(--s4)','var(--s2)','var(--warn)'];
+  document.querySelectorAll('[data-stk]').forEach(box=>{
+    JSON.parse(box.dataset.stk).forEach(([name,n,parts])=>{
+      const r=document.createElement('div');r.className='r';
+      const bar=parts.map((p,i)=>p?`<span data-w="${(p/n*100).toFixed(2)}" style="background:${qc[i]}" data-k="${i}" data-p="${p}"></span>`:'').join('');
+      r.innerHTML=`<div class="lab">${name}</div><div class="bar">${bar}</div><div class="cnt">${n} سطر</div>`;
+      r.querySelectorAll('span').forEach(s=>bindTip(s,`<b>${name}</b><br>${qn[s.dataset.k]}: ${s.dataset.p} سطر (${Math.round(s.dataset.p/n*100)}%)`));
+      box.appendChild(r);
+    });
+    box.classList.add('anim');
+  });
+
+  // donuts
+  document.querySelectorAll('[data-donut]').forEach(box=>{
+    const cfg=JSON.parse(box.dataset.donut),R=80,C=2*Math.PI*R;let off=0;
+    let svg=`<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="${R}" fill="none" stroke="var(--track)" stroke-width="26"/>`;
+    cfg.segs.forEach(([n,v,c],i)=>{const len=v/cfg.total*C,gap=cfg.segs.length>1?2:0;svg+=`<circle class="seg" data-i="${i}" cx="100" cy="100" r="${R}" stroke="${c}" stroke-dasharray="0 ${C}" data-len="${Math.max(len-gap,0)}" data-c="${C}" stroke-dashoffset="${-off}"/>`;off+=len});
+    svg+='</svg>';
+    box.innerHTML=svg+`<div class="center"><b class="num">${cfg.center}</b><span>${cfg.sub}</span></div>`;
+    const lg=box.parentElement.querySelector('[data-lg]');
+    cfg.segs.forEach(([n,v,c],i)=>{const pct=(v/cfg.total*100).toFixed(1);const d=document.createElement('div');d.innerHTML=`<i style="background:${c}"></i><span>${n}</span><span class="lv">${fmt(v,Number.isInteger(v)?0:2)} · ${pct}%</span>`;lg.appendChild(d);
+      const seg=box.querySelector(`circle[data-i="${i}"]`);bindTip(seg,`<b>${n}</b><br>${fmt(v,Number.isInteger(v)?0:2)} (${pct}%)`);});
+    box.classList.add('anim');
+  });
+
+  // daily damage columns
+  const dd=[["2",7,0,0],["4",4,0,0],["5",3,0,0],["8",7,0,0],["9",7,0,2],["12",3,0,0],["13",7,0,0],["17",4,0,0],["18",12,0,0],["19",4,0,0],["22",7,0,0],["23",5,0,0],["30",5,0,0]];
+  (function(){
+    const box=document.getElementById('dmgCols'),mx=15;
+    let h='<div class="cols anim">';dd.forEach(([d,g,b,p])=>{const pct=g/mx*100;h+=`<div class="c ${g>=10?'pk':''}" style="--h:${pct}%" data-d="${d}" data-g="${g}" data-b="${b}" data-p="${p}"><span class="t">${g||''}</span><div class="b" data-h="${pct}"></div></div>`});
+    h+='</div><div class="cols-x">'+dd.map(r=>`<span>${r[0]}</span>`).join('')+'</div>';
+    box.innerHTML=h;
+    box.querySelectorAll('.c').forEach(c=>bindTip(c,`<b>${c.dataset.d} نوفمبر</b><br>${c.dataset.g} غصن · ${c.dataset.b} ربطة · ${c.dataset.p} حبة`));
+    const t=document.getElementById('dmgTbl');
+    dd.forEach(([d,g,b,p])=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${d} نوفمبر</td><td class="n">${g}</td><td class="n">${b}</td><td class="n">${p}</td>`;t.appendChild(tr)});
+    const tr=document.createElement('tr');tr.className='total';tr.innerHTML='<td>الإجمالي</td><td class="n">75</td><td class="n">0</td><td class="n">2</td>';t.appendChild(tr);
+  })();
+
+  // daily outflow line
+  const daily=[601,462,785,709,456,331,352,449,396,320,639,436,382,441,258,280,411,552,757,131,316,299,386,285,189,305,232,248,243,356];
+  const wd=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  (function(){
+    const box=document.getElementById('dailyLine'),W=900,H=260,pl=40,pr=12,pt=14,pb=28,mx=1000;
+    const x=i=>W-pr-(i/(daily.length-1))*(W-pl-pr); // RTL: day 1 on the right
+    const y=v=>pt+(1-v/mx)*(H-pt-pb);
+    let g='';[0,250,500,750,1000].forEach(v=>{g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${pl-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+    const pts=daily.map((v,i)=>[x(i),y(v)]);
+    const d='M'+pts.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' L');
+    const area=d+` L${x(daily.length-1)},${y(0)} L${x(0)},${y(0)} Z`;
+    const avg=400.2;
+    let xt='';[1,5,10,15,20,25,30].forEach(dn=>{xt+=`<text class="ax" x="${x(dn-1)}" y="${H-6}" text-anchor="middle">${dn}</text>`});
+    box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="الصرف اليومي بالأغصان">
+      <g class="grid">${g}</g>${xt}
+      <path class="ar" d="${area}" style="opacity:0;transition:opacity 1s .8s"/>
+      <line class="avg" x1="${pl}" x2="${W-pr}" y1="${y(avg)}" y2="${y(avg)}"/>
+      <path class="ln" d="${d}"/>
+      <line class="xh" y1="${pt}" y2="${H-pb}"/>
+      <circle class="dot" r="5" style="opacity:0"/>
+      <rect x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent" class="hit"/>
+    </svg>`;
+    const svg=box.querySelector('svg'),ln=svg.querySelector('.ln'),L=ln.getTotalLength();
+    ln.style.strokeDasharray=L;ln.style.strokeDashoffset=L;ln.style.transition='stroke-dashoffset 2s cubic-bezier(.4,.1,.2,1)';
+    box.dataset.len=L;
+    const xh=svg.querySelector('.xh'),dot=svg.querySelector('.dot'),hit=svg.querySelector('.hit');
+    function onMove(ev){
+      const e=ev.touches?ev.touches[0]:ev,r=svg.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W;
+      let i=Math.round((W-pr-sx)/(W-pl-pr)*(daily.length-1));i=Math.max(0,Math.min(daily.length-1,i));
+      xh.setAttribute('x1',x(i));xh.setAttribute('x2',x(i));xh.style.opacity=.6;
+      dot.setAttribute('cx',x(i));dot.setAttribute('cy',y(daily[i]));dot.style.opacity=1;
+      const day=wd[new Date(2026,10,i+1).getDay()];
+      showTip(e,`<b>${day} ${i+1} نوفمبر</b><br>${fmt(daily[i])} غصن مصروف`);
+    }
+    hit.addEventListener('mousemove',onMove);hit.addEventListener('touchmove',onMove,{passive:true});
+    hit.addEventListener('mouseleave',()=>{hideTip();xh.style.opacity=0;dot.style.opacity=0});
+  })();
+
+  // count-up
+  function countUp(el){
+    const t=parseFloat(el.dataset.count),d=+(el.dataset.dec||0),suf=el.dataset.suf||'',dur=1400,s=performance.now();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(t,d)+suf;return}
+    (function step(n){const p=Math.min(1,(n-s)/dur),e=1-Math.pow(1-p,3);el.textContent=fmt(t*e,d)+suf;if(p<1)requestAnimationFrame(step)})(s);
+  }
+
+  function animate(el){
+    el.querySelectorAll('.fi').forEach(f=>f.style.width=f.dataset.w+'%');
+    el.querySelectorAll('.stk .bar span').forEach(f=>f.style.width=f.dataset.w+'%');
+    el.querySelectorAll('.cols .c .b').forEach(b=>b.style.height=b.dataset.h+'%');
+    el.querySelectorAll('circle.seg').forEach(c=>c.setAttribute('stroke-dasharray',`${c.dataset.len} ${c.dataset.c}`));
+    el.querySelectorAll('[data-count]').forEach(n=>{if(!n.dataset.done){n.dataset.done=1;countUp(n)}});
+    el.querySelectorAll('.linebox .ln').forEach(l=>l.style.strokeDashoffset=0);
+    el.querySelectorAll('.linebox .ar').forEach(a=>a.style.opacity=.08);
+    el.classList.add('in');
+  }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){animate(e.target);io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv,.card,.add').forEach(el=>io.observe(el));
+
+  // toc
+  const toc=document.getElementById('toc'),secs=[...document.querySelectorAll('section[data-t]')];
+  secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;toc.appendChild(a)});
+  const links=[...toc.querySelectorAll('a')];
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id));const a=toc.querySelector('a.on');if(a)a.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}}),{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(s=>so.observe(s));
+})();
+</script>
+</body>
+</html>
